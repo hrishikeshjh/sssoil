@@ -1,0 +1,5 @@
+{
+  "name": "DroneAgri Analyst",
+  "description": "AI-powered agricultural analysis for drone imagery, providing field health metrics, risk detection, and actionable farming insights.",
+  "requestFramePermissions": []
+}
